@@ -20,6 +20,15 @@ function App() {
       <img src={image} alt={desc} />
       <a href={site.url} target="_blank">{site.name}</a>
       <p>{sum}</p>
+      <ul>
+        {colors.map((item,idx) => {
+          return (
+            <li key={idx}>
+              <p>{item}</p>
+            </li>
+          )
+        })}
+      </ul>
     </>
   )
 }
